@@ -1,1 +1,56 @@
-
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coding Club</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+<style>
+.hero { background-color: darkred; color: white; padding: 60px 0; text-align: center; }
+.card:hover { background-color: lightyellow; }
+footer { background-color: black; color: white; text-align: center; padding: 10px; }
+</style>
+</head>
+<body>
+<nav class="navbar navbar-dark bg-dark">
+<div class="container">
+<span class="navbar-brand">Coding Club</span>
+<div>
+<a class="text-white me-3" href="#about">About</a>
+<a class="text-white me-3" href="#events">Events</a>
+<a class="text-white" href="#join">Join</a>
+</div>
+</div>
+</nav>
+<div class="hero">
+<h1>Learn. Build. Deploy.</h1>
+<p>Coding club of Chitkara University</p>
+<a href="#join" class="btn btn-warning">Join Now</a>
+</div>
+<div class="container my-4" id="about">
+<h2 class="text-center">What we do</h2>
+<div class="row">
+<div class="col-md-4"><div class="card p-3 mb-3"><h5>Workshops</h5><p>Weekly web development workshops.</p></div></div>
+<div class="col-md-4"><div class="card p-3 mb-3"><h5>Hackathons</h5><p>Build projects with your team.</p></div></div>
+<div class="col-md-4"><div class="card p-3 mb-3"><h5>Open Source</h5><p>Share your code on GitHub.</p></div></div>
+</div>
+</div>
+<div class="container" id="events">
+<h2 class="text-center">Events</h2>
+<ul class="list-group">
+<li class="list-group-item">HTML and CSS Bootcamp - 15 Dec</li>
+<li class="list-group-item">Bootstrap Workshop - 20 Dec</li>
+<li class="list-group-item">Hackathon - 5 Jan</li>
+</ul>
+</div>
+<div class="container my-4" id="join" style="max-width: 500px">
+<h2 class="text-center">Join Us</h2>
+<form>
+<input type="text" class="form-control mb-2" placeholder="Name">
+<input type="email" class="form-control mb-2" placeholder="Email">
+<button class="btn btn-dark w-100">Register</button>
+</form>
+</div>
+<footer>Chitkara University</footer>
+</body>
+</html>
