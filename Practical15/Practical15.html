@@ -1,1 +1,29 @@
-
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>News Portal</title>
+<style>
+body { font-family: Arial; margin: 0; background-color: lightgrey; }
+h1 { background-color: black; color: white; text-align: center; padding: 3vh; margin: 0; }
+.news { background-color: white; margin: 2%; padding: 2%; width: 92%; }
+ 
+@media (min-width: 600px) {
+  .news { width: 45%; float: left; }
+}
+@media (min-width: 992px) {
+  .news { width: 29%; }
+  h1 { background-color: darkred; }
+}
+</style>
+</head>
+<body>
+<h1>College News</h1>
+<div class="news"><h3>Tech Fest</h3><p>Tech fest starts on Monday.</p></div>
+<div class="news"><h3>New Lab</h3><p>A new computer lab is opened.</p></div>
+<div class="news"><h3>Placements</h3><p>Companies are visiting the campus.</p></div>
+<div class="news"><h3>Sports</h3><p>Annual sports meet next week.</p></div>
+<div class="news"><h3>Library</h3><p>Library is open till 10 PM.</p></div>
+<div class="news"><h3>Hackathon</h3><p>Results of hackathon are out.</p></div>
+</body>
+</html>
