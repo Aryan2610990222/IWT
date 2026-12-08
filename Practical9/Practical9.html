@@ -1,1 +1,36 @@
-
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Portal</title>
+<style>
+body { font-family: Arial; background-color: whitesmoke; margin: 0; }
+nav { background-color: darkblue; padding: 10px; }
+nav a { color: white; margin-right: 20px; text-decoration: none; }
+nav a:hover { color: yellow; }
+.box { width: 28%; float: left; background-color: white; border: 1px solid grey; margin: 10px; padding: 10px; }
+button { background-color: darkred; color: white; padding: 6px 12px; border: none; }
+.feedback { clear: both; background-color: white; margin: 10px; padding: 10px; }
+.msg { background-color: lightgreen; padding: 8px; }
+</style>
+</head>
+<body>
+<nav>
+<a href="#">Home</a>
+<a href="#">Attendance</a>
+<a href="#">Results</a>
+<a href="#">Logout</a>
+</nav>
+<h2 style="margin-left:10px">Welcome Aryan</h2>
+<div class="box"><h3>Attendance</h3><p>Total: 88%</p><button>View</button></div>
+<div class="box"><h3>Assignments</h3><p>3 pending</p><button>Submit</button></div>
+<div class="box"><h3>Notice</h3><p>Exam from 15 Dec</p><button>Read</button></div>
+<div class="feedback">
+<h3>Feedback</h3>
+<form>
+<textarea rows="3" cols="50"></textarea><br><br>
+<button>Send Feedback</button>
+</form>
+<p class="msg">Thank you for your feedback!</p>
+</div>
+</body>
+</html>
