@@ -1,1 +1,30 @@
-
+<!DOCTYPE html>
+<html>
+<head>
+<title>Pseudo Classes and Elements</title>
+<style>
+body { font-family: Arial; background-color: whitesmoke; }
+a { background-color: blue; color: white; padding: 8px; text-decoration: none; }
+a:hover { background-color: red; }
+input:focus { background-color: lightyellow; border: 2px solid red; }
+li:first-child { color: green; font-weight: bold; }
+li:nth-child(even) { background-color: lightblue; }
+p::first-letter { font-size: 30px; color: red; }
+.name::before { content: "Name: "; color: blue; }
+.name::after { content: " *"; color: red; }
+</style>
+</head>
+<body>
+<a href="#">Hover on me</a>
+<br><br>
+<input type="text" placeholder="Click here">
+<ul>
+<li>First item</li>
+<li>Second item</li>
+<li>Third item</li>
+<li>Fourth item</li>
+</ul>
+<p>This paragraph has a big first letter.</p>
+<p class="name">Aryan</p>
+</body>
+</html>
