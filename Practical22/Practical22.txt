@@ -1,1 +1,17 @@
-
+1. Create a new public repository on github.com named  aryan-college-site
+ 
+2. Open the website folder in Git Bash and type:
+ 
+   git init
+   git add .
+   git commit -m "first commit"
+   git branch -M main
+   git remote add origin https://github.com/<username>/aryan-college-site.git
+   git push -u origin main
+ 
+3. On GitHub open: Settings -> Pages
+   Source: Deploy from a branch
+   Branch: main, Folder: / (root) -> Save
+ 
+4. Open the link given by GitHub after 1-2 minutes:
+   https://<username>.github.io/aryan-college-site/
