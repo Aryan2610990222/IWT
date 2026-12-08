@@ -1,1 +1,30 @@
-
+<!DOCTYPE html>
+<html>
+<head>
+<title>Form Validation</title>
+<style>
+body { font-family: Arial; background-color: lightgrey; }
+form { width: 400px; margin: auto; background-color: white; padding: 20px; }
+h2 { text-align: center; color: darkred; }
+input { width: 95%; padding: 5px; margin: 5px 0; }
+input:valid { border: 2px solid green; }
+input:invalid { border: 2px solid red; }
+</style>
+</head>
+<body>
+<form>
+<h2>Registration</h2>
+Name (only letters, min 3):<br>
+<input type="text" required minlength="3" maxlength="20" pattern="[A-Za-z]+"><br>
+Email:<br>
+<input type="email" required><br>
+Mobile (10 digits):<br>
+<input type="text" required pattern="[0-9]{10}"><br>
+Age (17 to 30):<br>
+<input type="number" min="17" max="30" required><br>
+Password (min 8 characters):<br>
+<input type="password" minlength="8" required><br><br>
+<input type="submit" value="Submit">
+</form>
+</body>
+</html>
