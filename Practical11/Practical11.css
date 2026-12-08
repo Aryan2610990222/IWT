@@ -1,1 +1,8 @@
-
+h3 {
+  color: blue;
+  text-transform: uppercase;
+}
+.ext {
+  background-color: lightblue;
+  padding: 10px;
+}
