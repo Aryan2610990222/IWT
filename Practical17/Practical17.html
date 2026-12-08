@@ -1,1 +1,27 @@
-
+<!DOCTYPE html>
+<html>
+<head>
+<title>CSS Animation</title>
+<style>
+body { font-family: Arial; background-color: black; color: white; text-align: center; }
+.card { width: 150px; padding: 20px; margin: 20px; background-color: grey; display: inline-block; transition: 0.5s; }
+.card:hover { transform: rotate(10deg) scale(1.2); background-color: orange; }
+button { background-color: red; color: white; padding: 10px 20px; border: none; transition: 0.5s; }
+button:hover { background-color: green; transform: scale(1.2); }
+.ball { width: 50px; height: 50px; background-color: yellow; border-radius: 50%; margin: 70px auto 20px; animation: move 1s infinite; }
+@keyframes move {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-50px); }
+  100% { transform: translateY(0px); }
+}
+</style>
+</head>
+<body>
+<h1>CSS Animations</h1>
+<div class="card">Hover me</div>
+<div class="card">Hover me</div>
+<br>
+<button>Hover button</button>
+<div class="ball"></div>
+</body>
+</html>
